@@ -60,8 +60,7 @@ class TextField
 	
 	function TextField()
 	{
-		trace("who tried to call new TextField() LMFAO");
-		recompAbort();
+		recompError("who tried to call new TextField() LMFAO");
 	}
 	
 	//~ function replaceText(beginIndex: Number, endIndex: Number, newText: String): Void;
